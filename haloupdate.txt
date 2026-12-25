@@ -1,0 +1,46 @@
+
+
+11.09.10 18:46:15   C:\Users\Justin\Desktop\Halo\haloupdate.exe   untracked version   Sep  5 2003 18:54:48 ----------------------------------
+11.09.10 18:46:16   error accessing EXE Path in registry.
+11.09.10 18:46:16   initializing config with command line information
+11.09.10 18:46:16   reading user cfg
+11.09.10 18:46:16   Current configuration:
+11.09.10 18:46:16   End configuration
+11.09.10 18:46:16   running in manual mode
+11.09.10 18:46:21   wait process is finished, we are go
+11.09.10 18:46:21   creating the autopatcher object to find/download an update
+11.09.10 18:46:21   downloading to _halopat.tmp
+11.09.10 18:46:21   setting autopatcher to manual mode
+11.09.10 18:46:21   enabling cancel button
+11.09.10 18:46:22   autopatcher - manual mode
+11.09.10 18:46:22   autopatcher - retrycount config set to 0
+11.09.10 18:46:22   autopatcher - retrydelay config set to 0
+11.09.10 18:46:22   autopatcher - language is 'English'
+11.09.10 18:46:22   autopatcher error: MissingVersion
+11.09.10 18:46:25   disabling the cancel button
+11.09.10 18:46:25   deleting autopatcher object
+11.09.10 18:46:25   autopatcher failed
+11.09.10 18:46:25   Log Closed.
+
+
+11.12.10 10:09:47   C:\Users\Justin\Desktop\My Stuff\Games\Other\Games\Tetris\Halo\haloupdate.exe   untracked version   Sep  5 2003 18:54:48
+11.12.10 10:09:47   error accessing EXE Path in registry.
+11.12.10 10:09:48   initializing config with command line information
+11.12.10 10:09:48   reading user cfg
+11.12.10 10:09:48   Current configuration:
+11.12.10 10:09:48   End configuration
+11.12.10 10:09:48   running in manual mode
+11.12.10 10:09:48   wait process is finished, we are go
+11.12.10 10:09:48   creating the autopatcher object to find/download an update
+11.12.10 10:09:48   downloading to _halopat.tmp
+11.12.10 10:09:48   setting autopatcher to manual mode
+11.12.10 10:09:48   enabling cancel button
+11.12.10 10:09:49   autopatcher - manual mode
+11.12.10 10:09:49   autopatcher - retrycount config set to 0
+11.12.10 10:09:49   autopatcher - retrydelay config set to 0
+11.12.10 10:09:49   autopatcher - language is 'English'
+11.12.10 10:09:49   autopatcher error: MissingVersion
+11.12.10 10:09:50   disabling the cancel button
+11.12.10 10:09:50   deleting autopatcher object
+11.12.10 10:09:50   autopatcher failed
+11.12.10 10:09:50   Log Closed.
